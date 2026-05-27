@@ -1,0 +1,10 @@
+# Dependencias del Bot Gatekeeper (DevSecOps compliant)
+
+# Librería core para la API de Telegram (Asíncrona y eficiente)
+Telethon==1.36.0
+
+# Para leer variables de entorno
+python-dotenv==1.0.1
+
+# Base de datos asíncrona para recordatorios
+aiosqlite==0.20.0
